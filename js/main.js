@@ -55,8 +55,7 @@
     'contact.lead': 'Bir proje, test ya da Stickhop hakkında sorun mu var? Mesajlarına her zaman açığım.',
     'contact.cta': 'E-posta gönder',
     'contact.email': 'e-posta',
-    'contact.phone': 'telefon',
-    'footer.src': 'kaynak kod'
+    'contact.phone': 'telefon'
   };
 
   var EN = {};

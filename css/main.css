@@ -70,6 +70,7 @@ body {
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   overflow-x: hidden;
+  overflow-x: clip;
   transition: background-color .3s ease, color .3s ease;
 }
 
@@ -375,8 +376,9 @@ section { padding: clamp(64px, 10vw, 120px) var(--pad); max-width: 1440px; margi
 
 footer {
   max-width: 1440px; margin: 0 auto; padding: 28px var(--pad) 40px;
-  display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
+  text-align: center;
   font-family: var(--mono); font-size: 12.5px; color: var(--faint); border-top: 1px solid var(--line);
+  padding-bottom: max(40px, env(safe-area-inset-bottom));
 }
 
 /* ---------- Reveal on scroll ---------- */
@@ -407,3 +409,37 @@ footer {
 [data-theme="light"] .theme-toggle .sun { display: none; }
 [data-theme="light"] .theme-toggle .moon { display: block; }
 .project.featured .body { flex: none; }
+
+/* ---------- Small phones ---------- */
+@media (max-width: 640px) {
+  .nav { padding-top: 14px; padding-bottom: 14px; padding-left: max(var(--pad), env(safe-area-inset-left)); padding-right: max(var(--pad), env(safe-area-inset-right)); }
+  .brand { font-size: 12.5px; }
+  .nav-tools { gap: 6px; }
+  .pill { padding: 7px 11px; }
+  .hero { padding-top: 32px; gap: 40px; }
+  .lead { margin-top: 20px; }
+  .cta { margin-top: 28px; }
+  .cta .btn { flex: 1 1 auto; justify-content: center; }
+  .section-head { margin-bottom: 28px; }
+  .filters { gap: 6px; }
+  .chip { padding: 7px 13px; font-size: 12.5px; }
+  .project.featured .thumb.sky-thumb { min-height: 240px; }
+  .sky-thumb .title { left: 22px; top: 22px; }
+  .sky-thumb .sub { left: 24px; top: 74px; font-size: 14px; }
+  .job { padding-bottom: 32px; }
+  .contact-item { padding: 18px; }
+  .contact .big .btn { width: 100%; justify-content: center; }
+}
+@media (max-width: 360px) {
+  .brand .caret { display: none; }
+  .hero h1 { font-size: 42px; }
+}
+
+/* Above-the-fold content animates in on load, without waiting for the scroll observer */
+.hero .reveal { opacity: 1; transform: none; transition: none; animation: rise .7s cubic-bezier(.2, .7, .2, 1) both; }
+.hero .reveal:nth-child(2) { animation-delay: .06s; }
+.hero .reveal:nth-child(3) { animation-delay: .12s; }
+.hero .reveal:nth-child(4) { animation-delay: .18s; }
+.hero .reveal:nth-child(5) { animation-delay: .24s; }
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .hero .reveal { animation: none; } }
