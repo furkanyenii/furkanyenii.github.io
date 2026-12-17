@@ -53,9 +53,9 @@
     'exp.sarp': 'Python Flask ile bir hava durumu uygulaması geliştirdim, torrent ağındaki IP adreslerinin tespiti ve raporlanması üzerinde çalıştım.',
     'exp.bgs.when': 'Tem 2020 — Ağu 2020',
     'exp.bgs': 'Flutter ile mobil uygulama geliştirmeyi öğrendim ve şirketin uygulaması için bir arayüz geliştirdim.',
-    'contact.title1': 'Birlikte bir şeyler',
-    'contact.title2': 'üretelim.',
-    'contact.lead': 'Bir proje, test ya da Stickhop hakkında sorun mu var? Mesajlarına her zaman açığım.',
+    'contact.title1': 'Aklına takılan',
+    'contact.title2': 'bir şey mi var?',
+    'contact.lead': 'Projelerim, test otomasyonu ya da oyunlarım hakkında sormak istediğin bir şey varsa yaz. Her mesajı okuyorum.',
     'contact.cta': 'E-posta gönder',
     'contact.email': 'e-posta',
     'contact.phone': 'telefon'
