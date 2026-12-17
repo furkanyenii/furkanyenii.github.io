@@ -1,20 +1,44 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="Stickhop – Privacy Policy" data-title-tr="Stickhop – Gizlilik Politikası">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stickhop – Privacy Policy / Gizlilik Politikası</title>
+<meta name="theme-color" content="#5aa0d8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
 </head>
 <body>
-<header>
+
+<div class="bar">
+  <a class="back" href="./">← Stickhop</a>
+  <div class="lang" role="group" aria-label="Language / Dil">
+    <button type="button" value="en" aria-pressed="true">EN</button>
+    <button type="button" value="tr" aria-pressed="false">TR</button>
+  </div>
+</div>
+
+<header class="hero small">
+  <span class="studio">FURKY GAMES</span>
   <h1>STICKHOP</h1>
-  <p>Privacy Policy · Gizlilik Politikası</p>
-  <nav class="lang"><a href="#en">English</a><a href="#tr">Türkçe</a></nav>
+  <p class="tagline" data-lang-section="en" lang="en">Privacy Policy</p>
+  <p class="tagline" data-lang-section="tr" lang="tr">Gizlilik Politikası</p>
+  <div class="world" aria-hidden="true">
+    <i style="left:6%;width:9%;height:50px"></i>
+    <i style="left:24%;width:7%;height:80px"></i>
+    <i style="left:40%;width:11%;height:36px"></i>
+    <i style="left:60%;width:8%;height:70px"></i>
+    <i style="left:80%;width:10%;height:44px"></i>
+    <span class="ground"></span>
+  </div>
 </header>
+
 <main>
 
-<section id="en" lang="en">
+<section id="en" lang="en" class="card policy" data-lang-section="en">
 <h2>Privacy Policy</h2>
 <p class="note">Effective date: 8 December 2026</p>
 
@@ -65,9 +89,7 @@
 <p>Furky Games – <a href="mailto:yeniifurkan@gmail.com">yeniifurkan@gmail.com</a></p>
 </section>
 
-<hr style="margin:56px 0;border:0;border-top:1px solid #e3dccf">
-
-<section id="tr" lang="tr">
+<section id="tr" lang="tr" class="card policy" data-lang-section="tr">
 <h2>Gizlilik Politikası</h2>
 <p class="note">Yürürlük tarihi: 8 Aralık 2026</p>
 
@@ -119,6 +141,6 @@
 </section>
 
 </main>
-<footer>© 2026 Furky Games</footer>
+<footer>© 2026 Furky Games · <a href="./">Stickhop</a> · <a href="../">furkanyenii.github.io</a></footer>
 </body>
 </html>

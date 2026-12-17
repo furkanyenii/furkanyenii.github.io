@@ -1,39 +1,128 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-en="Stickhop – Furky Games" data-title-tr="Stickhop – Furky Games">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Stickhop – Furky Games</title>
+<meta name="description" content="Stickhop: an endless stickman runner for iPhone and iPad by Furky Games. Support, FAQ and contact.">
+<meta name="theme-color" content="#5aa0d8">
+<meta property="og:title" content="Stickhop – Furky Games">
+<meta property="og:description" content="An endless stickman runner for iPhone and iPad.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="lang.js"></script>
 </head>
 <body>
-<header>
-  <h1>FURKY GAMES</h1>
-  <p>Small games for short breaks.</p>
-</header>
-<main>
-  <div class="card">
-    <h2 style="margin-top:0">Stickhop</h2>
-    <p>An endless stickman runner for iPhone and iPad. Hop from bar to bar, dodge spikes, arrows and geysers, and see how far you can go.</p>
-    <p><a href="privacy.html">Privacy Policy</a> · <a href="privacy.html#tr">Gizlilik Politikası</a></p>
+
+<div class="bar">
+  <a class="back" href="../">← furkanyenii</a>
+  <div class="lang" role="group" aria-label="Language / Dil">
+    <button type="button" value="en" aria-pressed="true">EN</button>
+    <button type="button" value="tr" aria-pressed="false">TR</button>
   </div>
-  <h2 id="support">Support</h2>
-  <p><strong>How do I play?</strong> The runner runs on its own. Tap anywhere for a short hop, hold for a high jump, and tap again in the air to dive down. HOW TO PLAY on the main menu shows every move.</p>
-  <p><strong>My best distance is gone on my new device.</strong> Sign in to Game Center (Settings › Game Center) and open the game: your best comes back from the leaderboard.</p>
-  <p><strong>Do I have to watch ads?</strong> No. The only ad is an optional video to continue a run after a fall. If you don't tap it, no ad plays.</p>
-  <p><strong>How do I change my ad choices?</strong> Tracking: Settings › Privacy &amp; Security › Tracking. In the EEA, UK and Switzerland: AD PRIVACY in the game's settings.</p>
-  <p><strong>The lightning flashes bother me.</strong> Turn off LIGHTNING in the game's settings (the gear on the main menu).</p>
-  <p><strong>How do I delete my data?</strong> All game data is stored on your device. Deleting the app deletes it.</p>
+</div>
 
-  <h2>Destek</h2>
-  <p><strong>Nasıl oynanır?</strong> Koşucu kendi koşar. Kısa zıplamak için dokun, yüksek zıplamak için basılı tut, havadayken tekrar dokunarak aşağı dal. Ana menüdeki NASIL OYNANIR tüm hareketleri gösterir.</p>
-  <p><strong>Yeni cihazımda rekorum yok.</strong> Game Center'a giriş yap (Ayarlar › Game Center) ve oyunu aç. Rekorun skor tablosundan geri gelir.</p>
-  <p><strong>Reklam izlemek zorunda mıyım?</strong> Hayır. Tek reklam, düştükten sonra koşuya devam etmek için isteğe bağlı bir video. Dokunmazsan reklam oynamaz.</p>
-  <p><strong>Verilerimi nasıl silerim?</strong> Oyunun tüm verileri cihazında saklanır. Uygulamayı silince silinir.</p>
+<header class="hero">
+  <span class="studio">FURKY GAMES</span>
+  <h1>STICKHOP</h1>
+  <p class="tagline" data-lang-section="en" lang="en">Small games for short breaks. Hop from bar to bar and see how far you can go.</p>
+  <p class="tagline" data-lang-section="tr" lang="tr">Kısa molalar için küçük oyunlar. Çubuktan çubuğa zıpla, ne kadar uzağa gidebildiğini gör.</p>
+  <div class="badges">
+    <span class="badge">📱 iPhone &amp; iPad</span>
+    <span class="badge">🏆 Game Center</span>
+    <span class="badge"><span data-lang-section="en">Free · no forced ads</span><span data-lang-section="tr">Ücretsiz · zorunlu reklam yok</span></span>
+  </div>
+  <div class="world" aria-hidden="true">
+    <svg class="runner" viewBox="0 0 40 64" fill="none" stroke="#151a28" stroke-width="5" stroke-linecap="round"><circle cx="20" cy="9" r="7" fill="#151a28"/><path d="M20 16v22M20 24l-12 8M20 24l14-4M20 38l-10 22M20 38l12 18"/></svg>
+    <i style="left:5%;width:9%;height:64px"></i>
+    <i style="left:20%;width:7%;height:100px"></i>
+    <i style="left:33%;width:11%;height:44px"></i>
+    <i style="left:52%;width:8%;height:86px"></i>
+    <i style="left:66%;width:10%;height:56px"></i>
+    <i style="left:83%;width:8%;height:110px"></i>
+    <span class="ground"></span>
+  </div>
+</header>
 
-  <h2>Contact · İletişim</h2>
-  <p>Questions, bugs or feedback: <a href="mailto:yeniifurkan@gmail.com">yeniifurkan@gmail.com</a></p>
+<main>
+
+  <!-- ===== English ===== -->
+  <div data-lang-section="en" lang="en">
+    <section class="card">
+      <span class="eyebrow">The game</span>
+      <h2>Stickhop</h2>
+      <p>An endless stickman runner for iPhone and iPad. Hop from bar to bar, dodge spikes, arrows and geysers, and see how far you can go.</p>
+      <div class="features">
+        <div class="feature"><b>Tap</b><span>a short hop</span></div>
+        <div class="feature"><b>Hold</b><span>a high jump</span></div>
+        <div class="feature"><b>Tap in the air</b><span>dive down</span></div>
+      </div>
+      <p style="margin-top:22px"><a href="privacy.html#en">Privacy Policy</a></p>
+    </section>
+
+    <section class="card" id="support">
+      <span class="eyebrow">Support</span>
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details open><summary>How do I play?</summary><p>The runner runs on its own. Tap anywhere for a short hop, hold for a high jump, and tap again in the air to dive down. HOW TO PLAY on the main menu shows every move.</p></details>
+        <details><summary>My best distance is gone on my new device.</summary><p>Sign in to Game Center (Settings › Game Center) and open the game: your best comes back from the leaderboard.</p></details>
+        <details><summary>Do I have to watch ads?</summary><p>No. The only ad is an optional video to continue a run after a fall. If you don't tap it, no ad plays.</p></details>
+        <details><summary>How do I change my ad choices?</summary><p>Tracking: Settings › Privacy &amp; Security › Tracking. In the EEA, UK and Switzerland: AD PRIVACY in the game's settings.</p></details>
+        <details><summary>The lightning flashes bother me.</summary><p>Turn off LIGHTNING in the game's settings (the gear on the main menu).</p></details>
+        <details><summary>How do I delete my data?</summary><p>All game data is stored on your device. Deleting the app deletes it.</p></details>
+      </div>
+    </section>
+
+    <section class="card contact">
+      <div>
+        <h2>Still stuck?</h2>
+        <p>Questions, bugs or feedback: we read every email.</p>
+      </div>
+      <a class="btn" href="mailto:yeniifurkan@gmail.com?subject=Stickhop">yeniifurkan@gmail.com →</a>
+    </section>
+  </div>
+
+  <!-- ===== Türkçe ===== -->
+  <div data-lang-section="tr" lang="tr">
+    <section class="card">
+      <span class="eyebrow">Oyun</span>
+      <h2>Stickhop</h2>
+      <p>iPhone ve iPad için sonsuz bir stickman koşu oyunu. Çubuktan çubuğa zıpla, dikenlerden, oklardan ve gayzerlerden kaç, ne kadar uzağa gidebildiğini gör.</p>
+      <div class="features">
+        <div class="feature"><b>Dokun</b><span>kısa zıplama</span></div>
+        <div class="feature"><b>Basılı tut</b><span>yüksek zıplama</span></div>
+        <div class="feature"><b>Havada dokun</b><span>aşağı dal</span></div>
+      </div>
+      <p style="margin-top:22px"><a href="privacy.html#tr">Gizlilik Politikası</a></p>
+    </section>
+
+    <section class="card" id="destek">
+      <span class="eyebrow">Destek</span>
+      <h2>Sık sorulan sorular</h2>
+      <div class="faq">
+        <details open><summary>Nasıl oynanır?</summary><p>Koşucu kendi koşar. Kısa zıplamak için dokun, yüksek zıplamak için basılı tut, havadayken tekrar dokunarak aşağı dal. Ana menüdeki NASIL OYNANIR tüm hareketleri gösterir.</p></details>
+        <details><summary>Yeni cihazımda rekorum yok.</summary><p>Game Center'a giriş yap (Ayarlar › Game Center) ve oyunu aç. Rekorun skor tablosundan geri gelir.</p></details>
+        <details><summary>Reklam izlemek zorunda mıyım?</summary><p>Hayır. Tek reklam, düştükten sonra koşuya devam etmek için isteğe bağlı bir video. Dokunmazsan reklam oynamaz.</p></details>
+        <details><summary>Reklam tercihlerimi nasıl değiştiririm?</summary><p>Takip: Ayarlar › Gizlilik ve Güvenlik › Takip. AEA, Birleşik Krallık ve İsviçre'de: oyunun ayarlarındaki REKLAM GİZLİLİĞİ.</p></details>
+        <details><summary>Şimşek efektleri beni rahatsız ediyor.</summary><p>Oyunun ayarlarından (ana menüdeki dişli) ŞİMŞEK seçeneğini kapat.</p></details>
+        <details><summary>Verilerimi nasıl silerim?</summary><p>Oyunun tüm verileri cihazında saklanır. Uygulamayı silince silinir.</p></details>
+      </div>
+    </section>
+
+    <section class="card contact">
+      <div>
+        <h2>Hâlâ takıldın mı?</h2>
+        <p>Soru, hata bildirimi ya da geri bildirim: her e-postayı okuyoruz.</p>
+      </div>
+      <a class="btn" href="mailto:yeniifurkan@gmail.com?subject=Stickhop">yeniifurkan@gmail.com →</a>
+    </section>
+  </div>
+
 </main>
-<footer>© 2026 Furky Games</footer>
+
+<footer>© 2026 Furky Games · <a href="../">furkanyenii.github.io</a></footer>
 </body>
 </html>
