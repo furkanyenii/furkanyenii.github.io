@@ -15,6 +15,7 @@
     'nav.experience': 'deneyim',
     'nav.contact': 'iletişim',
     'hero.lead': 'İlkokul yıllarımda Google\'da bir şey araştırırken yanlışlıkla bir web sayfasının kaynak kodunu açtım ve o kodların ne olduğunu anlamaya çalıştım. O merak, teknolojiden yazılım mühendisliğine uzanan bir yolculuğa dönüştü. Bugün test otomasyonu, mobil uygulamalar ve küçük oyunlar geliştiriyorum.',
+    'hero.role': 'QA Mühendisi &amp; Bağımsız Geliştirici.',
     'hero.cta1': 'Projeleri gör',
     'hero.cta2': 'İletişime geç',
     'bento.badge': 'iOS oyunu',
@@ -68,8 +69,8 @@
   ariaNodes.forEach(function (el) { EN[el.dataset.i18nAria] = el.getAttribute('aria-label'); });
 
   var TITLES = {
-    en: 'Furkan Yeni · QA Engineer & Builder',
-    tr: 'Furkan Yeni · QA Mühendisi & Geliştirici'
+    en: 'Furkan Yeni · QA Engineer & Indie Maker',
+    tr: 'Furkan Yeni · QA Mühendisi & Bağımsız Geliştirici'
   };
 
   function setLang(lang) {

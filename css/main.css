@@ -466,3 +466,9 @@ footer {
   background: #2143c4; color: #fff; font: 600 12px var(--mono); padding: 5px 11px; border-radius: 999px;
 }
 @media (max-width: 1080px) { .project.tall { grid-row: auto; } .paper-thumb { max-height: 420px; } }
+
+/* JetBrains Mono turns "<!--", "-->", "->" etc. into ligature arrows; show the raw characters */
+.mono, .eyebrow, .nav, .brand, .pill, .code, .card small, .label, .tag, .chip, .job .when, .soon-tag, footer {
+  font-variant-ligatures: none;
+  font-feature-settings: "liga" 0, "calt" 0;
+}
