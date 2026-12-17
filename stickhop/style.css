@@ -161,3 +161,6 @@ footer {
   text-align: center; color: var(--muted); font: 500 13px var(--mono); padding: 28px 20px 40px;
 }
 footer a { color: var(--muted); }
+.badge.soon { background: var(--accent); }
+.js[data-lang="en"] .badge span[data-lang-section="en"],
+.js[data-lang="tr"] .badge span[data-lang-section="tr"] { display: inline; }

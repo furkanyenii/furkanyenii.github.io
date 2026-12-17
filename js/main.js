@@ -18,7 +18,6 @@
     'hero.role': 'QA Mühendisi &amp; Indie&nbsp;Maker.',
     'hero.cta1': 'Projeleri gör',
     'hero.cta2': 'İletişime geç',
-    'bento.badge': 'iOS oyunu',
     'bento.stickhop': 'Sonsuz bir stickman koşu oyunu. Çubuktan çubuğa zıpla, dikenlerden, oklardan ve gayzerlerden kaç.',
     'bento.go': 'Oyuna göz at',
     'bento.now': 'şu an',
