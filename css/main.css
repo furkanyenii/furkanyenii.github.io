@@ -472,3 +472,9 @@ footer {
   font-variant-ligatures: none;
   font-feature-settings: "liga" 0, "calt" 0;
 }
+
+/* Small screens: the skyline spans the whole card, so keep the text above it */
+@media (max-width: 640px) {
+  .sky { padding-bottom: 84px; min-height: 0; }
+  .sky p { max-width: none; }
+}
