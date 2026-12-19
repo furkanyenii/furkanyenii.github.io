@@ -81,6 +81,10 @@
       var v = dict[el.dataset.i18nAria];
       if (v != null) el.setAttribute('aria-label', v);
     });
+    document.querySelectorAll('img[data-src-tr]').forEach(function (img) {
+      if (!img.dataset.srcEn) img.dataset.srcEn = img.getAttribute('src');
+      img.setAttribute('src', lang === 'tr' ? img.dataset.srcTr : img.dataset.srcEn);
+    });
     root.lang = lang;
     document.title = TITLES[lang];
     document.querySelectorAll('.lang-switch [data-lang]').forEach(function (b) {

@@ -20,6 +20,12 @@
     d.lang = l;
     var t = d.getAttribute('data-title-' + l);
     if (t) document.title = t;
+    var imgs = document.querySelectorAll('img[data-src-tr]');
+    for (var j = 0; j < imgs.length; j++) {
+      var im = imgs[j];
+      if (!im.dataset.srcEn) im.dataset.srcEn = im.getAttribute('src');
+      im.setAttribute('src', l === 'tr' ? im.dataset.srcTr : im.dataset.srcEn);
+    }
     var btns = document.querySelectorAll('.lang button');
     for (var i = 0; i < btns.length; i++) btns[i].setAttribute('aria-pressed', String(btns[i].value === l));
     if (save) { try { localStorage.setItem('lang', l); } catch (e) {} }
